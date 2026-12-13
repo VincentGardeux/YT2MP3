@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YT2MP3",
+  "version": "1.3.0",
+  "description": "Save a YouTube video as MP3 audio or MP4 video with the local YT2MP3 helper for Windows.",
+  "minimum_chrome_version": "105",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy9OyUYpSjrJx+gwmCXCYvR5FntcbXvQrQD0RIlr0cdov7J97gi2/sq8Gu27imKQcczQoFmtXjA+wPxgpmoDlIAroXPfqjUe8wwYRb8niYVMt+06D9Qjr+tXd/AmL11wxrh+rEDN6toyZAY+wvs7iGbbvDjY8EhVJPNVM6F29G0TflfF6DjCIWPQp85fYo8Jtw6PgYR7ab1qv5cezPQpQzEvAOujd2q+q5h1iYVgQILz9soHb0k8m/fN4oj+2M5qjdFHs/kfEC8pnlUPKfvg4QOkYK6DDlCzEnpen/BIAOugA6MITSTpD+mqYe+0hmdbpmIFrBX75/U1oozPfdmotEQIDAQAB",
+  "permissions": ["activeTab", "nativeMessaging", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": {
+    "default_title": "Save as MP3 or MP4",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; img-src 'self' https://i.ytimg.com; object-src 'none'"
+  }
+}
